@@ -76,7 +76,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 });
 
 // ===== CONTACT FORM SUBMIT =====
-emailjs.init("0TlHjDplXmjP7VM4j");
+emailjs.init("0TlHjDplXmjP7idxzZ3");
 
 function handleSubmit(event) {
 
@@ -90,8 +90,8 @@ function handleSubmit(event) {
   };
 
   emailjs.send(
-    "service_l1ga5ig",
-    "template_8b5znxj",
+    "service_61na8jb",
+    "template_89Bbcdweg",
     params
   )
 
